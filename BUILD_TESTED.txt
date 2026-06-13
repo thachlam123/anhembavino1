@@ -1,0 +1,9 @@
+Build verification
+==================
+Tested in the sandbox with:
+
+npm install
+npm run build
+
+Result: build completed successfully.
+Note: npm audit reported dependency vulnerabilities from third-party packages. The app source itself built without TypeScript/import/runtime build errors.
